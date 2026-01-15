@@ -8,12 +8,14 @@
 #ifndef _INST_H
 #define _INST_H
 
-typedef	char s8;
-typedef	unsigned char u8;	
-typedef	unsigned short u16;	
-typedef	short s16;
-typedef	unsigned long u32;	
-typedef	long s32;
+#include <cstdint>
+
+typedef	int8_t s8;
+typedef	uint8_t u8;
+typedef	uint16_t u16;
+typedef	int16_t s16;
+typedef	uint32_t u32;
+typedef	int32_t s32;
 
 #define INST_PING 0x01
 #define INST_READ 0x02
